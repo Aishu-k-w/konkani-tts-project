@@ -1,0 +1,401 @@
+input_text,target_text
+"translate English to Konkani: Hello, how are you?",हॅलो कशे आसात तुमी?
+"translate English to Konkani: I am fine, thank you","हांव बरो आसां, धन्यवाद"
+translate English to Konkani: What is your name?,तुमचें नांव किदें?
+translate English to Konkani: My name is Harsha,म्हजें नांव हर्षा
+translate English to Konkani: Nice to meet you,तुमकां मेळून बरें दिसलें
+translate English to Konkani: Where are you from?,तुमी खंयचे?
+translate English to Konkani: I am from Goa,हांव गोंयचो
+translate English to Konkani: How is your family?,तुमचें कुटुंब कशें आसा?
+translate English to Konkani: Everyone is fine,सगळे बरे आसात
+translate English to Konkani: What are you doing?,तुमी किदें करतात?
+translate English to Konkani: I am working,हांव काम करतां
+translate English to Konkani: Come here,हांगा यो
+translate English to Konkani: Sit down,बस
+translate English to Konkani: Please wait,कृपा करून वाट पळयात
+translate English to Konkani: I am coming,हांव येतां
+translate English to Konkani: Where are you going?,खंय वता?
+translate English to Konkani: I am going home,हांव घरा वता
+translate English to Konkani: See you tomorrow,तुका फाल्यां मेळटा
+translate English to Konkani: See you later,मागीर मेळया
+translate English to Konkani: Good morning,बरी सकाळ आंवडेतां
+translate English to Konkani: Good night,देव बरी रात दिवं
+translate English to Konkani: Thank you,तुका देव बरें करूं
+translate English to Konkani: You're welcome,तुमकां येवकार
+translate English to Konkani: I am sorry,माफ करात
+translate English to Konkani: No problem,कांय नजो
+translate English to Konkani: Don't worry,हुस्को करचो न्हय
+translate English to Konkani: It's okay,तें बरें आसा
+translate English to Konkani: Take care,काळजी घे
+translate English to Konkani: Call me later,म्हाका फुडें फोन करात
+translate English to Konkani: I will call you,हांव तुका फोन करतलों
+translate English to Konkani: Did you understand?,तुमकां समजलें?
+translate English to Konkani: I don't understand,म्हाका समजना
+translate English to Konkani: Please say again,कृपा करून परत सांगात
+translate English to Konkani: Slowly,सवकास
+translate English to Konkani: What did you say?,कितें म्हणलें?
+translate English to Konkani: I didn't hear,आयकलें ना
+translate English to Konkani: Can you help me?,तुमी म्हाका मजत करूंक शकतले?
+translate English to Konkani: Ok,बरें
+translate English to Konkani: Why are you late?,कित्याक उशीर जाता?
+translate English to Konkani: I am very tired,हांव खूब थकलां
+translate English to Konkani: This is my father,हो म्हजो बापूय
+translate English to Konkani: This is my mother,ही म्हजी आवय
+translate English to Konkani: He is my brother,तो म्हजो भाव
+translate English to Konkani: She is my sister,ती म्हजी भयण
+translate English to Konkani: I have one brother,म्हजो एक भाव आसा
+translate English to Konkani: I have two sisters,म्हाका दोन भयणी आसात
+translate English to Konkani: My family is small,म्हजें कुटुंब ल्हान
+translate English to Konkani: My family is big,म्हजें कुटुंब व्हडलें
+translate English to Konkani: My father works in an office,म्हजो बापूय एका ऑफिसांत काम करता
+translate English to Konkani: My mother is a teacher,म्हजी आवय एक शिक्षक
+translate English to Konkani: My brother is studying,म्हजो भाव शिकता
+translate English to Konkani: My sister got married,भयणीचें लग्न जालें
+translate English to Konkani: This is my friend,हो म्हजो इश्ट
+translate English to Konkani: He is my best friend,तो म्हजो सगळ्यांत बरो इश्ट
+translate English to Konkani: We live together,आमी एकठांय रावतात
+translate English to Konkani: My grandfather is very old,म्हजो आजो बरोच जाण्टो
+translate English to Konkani: My grandmother tells stories,म्हजी आजी काणयो सांगता
+translate English to Konkani: I love my family,म्हज्या कुटुंबाचो म्हाका मोग आसा
+translate English to Konkani: We eat together,आमी एकठांय जेवतात
+translate English to Konkani: My father is a good man,म्हजो बापूय बरो मनीस
+translate English to Konkani: My mother cooks well,आवय बरी रांदता
+translate English to Konkani: My brother is intelligent,म्हजो भाव बुदवंत आसा
+translate English to Konkani: My sister is beautiful,म्हजी भयण सुंदर आसा
+translate English to Konkani: I have many relatives,म्हाका खुबशे सोयरे आसात
+translate English to Konkani: My uncle lives in Mumbai,काका मुंबय रावता
+translate English to Konkani: My aunt is a doctor,माजी मावशी दोतोर
+translate English to Konkani: How many children do you have?,तुमकां कितले भुरगे आसात?
+translate English to Konkani: I have no children yet,अजून म्हाका भुरगीं नात
+translate English to Konkani: My cousin is coming today,आज म्हजो मामाचो भाव येता
+translate English to Konkani: The whole family is here,सगळें कुटुंब हांगा आसा
+translate English to Konkani: I am hungry,उपाशी आसां
+translate English to Konkani: I am thirsty,तान लागल्या
+translate English to Konkani: What do you want to eat?,तुमकां कितें खावपाक जाय?
+translate English to Konkani: I want rice,म्हाका तांदूळ जाय
+translate English to Konkani: This food is delicious,हें जेवण रुचीक आसता
+translate English to Konkani: This is very spicy,हें खूब तिखट आसता
+translate English to Konkani: This is too sweet,हें चड गोड
+translate English to Konkani: I don't like this,म्हाका हें आवडना
+translate English to Konkani: Give me water,म्हाका उदक दि
+translate English to Konkani: The water is cold,उदक थंड आसा
+translate English to Konkani: I want tea,म्हाका च्या जाय
+translate English to Konkani: Do you want coffee?,तुमकां कॉफी जाय?
+translate English to Konkani: What did you cook today?,आयज कितें शिजयलें?
+translate English to Konkani: I cooked fish curry,हांवें नुस्त्याची कढी शिजयली
+translate English to Konkani: I like chicken,म्हाका कोंबडी आवडटा
+translate English to Konkani: I don't eat meat,मांस खावंक ना
+translate English to Konkani: Give me some more,म्हाका आनीक दि
+translate English to Konkani: That's enough,इतलेंच पुरो
+translate English to Konkani: The food is ready,जेवण तयार जालां
+"translate English to Konkani: Come, let's eat","ये, जेवया"
+translate English to Konkani: Have you eaten?,तुवें खालें?
+translate English to Konkani: I already ate,हांवें पयलींच जेवलें
+translate English to Konkani: I haven't eaten yet,अजून जेवंक ना
+translate English to Konkani: Wash your hands,हात धुव
+translate English to Konkani: The food is very tasty,जेवण खूब रुचीक आसा
+translate English to Konkani: Who made this?,हें कोणे तयार केलें?
+translate English to Konkani: I am full,हांव भरिल्लो आसां
+translate English to Konkani: I want fruits,म्हाका फळां जाय
+translate English to Konkani: Give me that banana,म्हाका तें केळीं दि
+translate English to Konkani: Heat the food,जेवण गरम कर
+translate English to Konkani: The milk is hot,दूद गरम आसा
+translate English to Konkani: The bread is hot,भाकरी गरम आसा
+translate English to Konkani: Buy vegetables,भाजी विकत घे
+translate English to Konkani: This fish is fresh,हें नुस्तें ताजें आसा
+translate English to Konkani: I want ice cream,म्हाका आइसक्रीम जाय
+translate English to Konkani: The weather is good today,आयज हवामान बरें आसा
+translate English to Konkani: It's raining,पावस पडटा
+translate English to Konkani: It's very hot,खूब गरम आसा
+translate English to Konkani: It's very cold,खूब थंडसाण आसा
+translate English to Konkani: The sun is shining,सुर्याचो उजवाड पडटा
+translate English to Konkani: It's cloudy,ढगाळ आसा
+translate English to Konkani: There is wind,वारें आसा
+translate English to Konkani: It will rain tomorrow,फाल्यां पावस पडटलो
+translate English to Konkani: The weather is pleasant,हवामान सुखद आसा
+translate English to Konkani: I like this weather,म्हाका हें हवामान आवडटा
+translate English to Konkani: The flowers are blooming,फुलां फुलतात
+translate English to Konkani: The tree is big,झाड व्हडलें
+translate English to Konkani: The garden is beautiful,बाग सोबीत आसा
+translate English to Konkani: The sky is clear,मळब निवळ आसा
+translate English to Konkani: I can see the moon,म्हाका चंद्र पळोवंक मेळटा
+translate English to Konkani: The stars are shining,नखेत्रां चकचकीत जातात
+translate English to Konkani: It's getting dark,काळोख जावपाक लागला
+translate English to Konkani: It's very bright,खूप उजवाड आसा
+translate English to Konkani: The sea is nearby,दर्या लागीं आसा
+translate English to Konkani: The mountain is far,दोंगर पयस आसा
+translate English to Konkani: The river is flowing,न्हंय व्हांवता
+translate English to Konkani: It's foggy today,आयज धुकें पडलां
+translate English to Konkani: The storm is coming,वादळ येत आसा
+translate English to Konkani: It stopped raining,पावस पडपाक बंद जालो
+translate English to Konkani: Winter is coming,गिमाळो येत आसा
+translate English to Konkani: What time is it?,कितलो वेळ आसा?
+translate English to Konkani: It's five o'clock,पांच वरां जाल्यात
+translate English to Konkani: It's half past three,साडे तीन वरां जाल्यात
+translate English to Konkani: What day is today?,आयज खंयचो दीस?
+translate English to Konkani: Today is Monday,आयज सोमार
+translate English to Konkani: Tomorrow is Tuesday,फाल्यां मंगळार
+translate English to Konkani: Yesterday was Sunday,काल आयतार आशिल्लो
+translate English to Konkani: What's the date today?,आयज कितली तारीख?
+translate English to Konkani: Today is the fifteenth,आयज पंदरावो
+translate English to Konkani: Which month is this?,हो खंयचो म्हयनो?
+translate English to Konkani: This is January,हो जानेवारी म्हयनो
+translate English to Konkani: Wake up early,बेगीन जागो जावप
+translate English to Konkani: I woke up late,म्हाका उसरां जागो जालो
+translate English to Konkani: Go to sleep,न्हीद वच
+translate English to Konkani: I can't sleep,म्हाका न्हीद येना
+translate English to Konkani: How many days?,कितले दीस?
+translate English to Konkani: Two days,दोन दीस
+translate English to Konkani: Three weeks,तीन सप्तकां
+translate English to Konkani: Four months,चार म्हयने
+translate English to Konkani: Five years,पांच वर्सां
+translate English to Konkani: One hour,एक तास
+translate English to Konkani: Ten minutes,धा मिनटां
+translate English to Konkani: Wait a minute,एक मिनिट थांब
+translate English to Konkani: Come at six,स वरांचेर येयात
+translate English to Konkani: I'll come at seven,सात वरांचेर येतलों
+translate English to Konkani: It's too late,खूप उशीर जाला
+translate English to Konkani: It's too early,अजून बेगीन जालां
+translate English to Konkani: We have time,आमकां वेळ आसा
+translate English to Konkani: There's no time,वेळ ना
+translate English to Konkani: Hurry up,ताकतीक करात
+translate English to Konkani: I go to school,शाळेंत वता
+translate English to Konkani: My brother studies in college,म्हजो भाव कॉलेजींत शिकता
+translate English to Konkani: What are you studying?,तुमी कितें शिकतात?
+translate English to Konkani: I am studying engineering,हांव अभियांत्रिकीचो अभ्यास करतां
+translate English to Konkani: I like reading books,पुस्तकां वाचपाक आवडटा
+translate English to Konkani: This book is very good,हें पुस्तक खूब बरें आसा
+translate English to Konkani: The teacher is good,शिक्षक बरो आसा
+translate English to Konkani: I don't understand mathematics,गणित म्हाका समजना
+translate English to Konkani: English is easy,इंग्लीश ही सोपी
+translate English to Konkani: Hindi is difficult,हिंदी कठीण आसा
+translate English to Konkani: When is the exam?,परिक्षा केन्ना?
+translate English to Konkani: I have an exam tomorrow,फाल्यां म्हजी परिक्षा आसा
+translate English to Konkani: Did you do your homework?,तुमी तुमचो गृहपाठ केलो?
+translate English to Konkani: I forgot my homework,गृहपाठ विसरलो
+translate English to Konkani: Bring your notebook,तुमची नोटबुक हाडून दिवची
+translate English to Konkani: Give me a pen,म्हाका एक पेन दि
+translate English to Konkani: I need a pencil,म्हाका पेन्सिल जाय
+translate English to Konkani: Write on the board,फळ्याचेर बरोवचें
+translate English to Konkani: Read this,हें वाचात
+translate English to Konkani: I got good marks,म्हाका बरे गूण मेळ्ळे
+translate English to Konkani: I failed the exam,परिक्षेंत फेल जालो
+translate English to Konkani: I passed with first class,पयल्या वर्गांत पास जालो
+translate English to Konkani: The school is far,शाळा पयस आसा
+translate English to Konkani: The college is nearby,कॉलेज लागीं आसा
+translate English to Konkani: What did you learn today?,आयज कितें शिकलें?
+translate English to Konkani: I learned new things,नवी गजाल शिकली
+translate English to Konkani: This is very interesting,हें खूब मनोरंजक आसा
+translate English to Konkani: I am bored,म्हाका कंटाळो आयला
+translate English to Konkani: Pay attention,लक्ष दि
+translate English to Konkani: Listen carefully,बारीकसाणेन आयकात
+translate English to Konkani: What do you do?,तुमी कितें करतात ?
+translate English to Konkani: I am a teacher,हांव एक शिक्षक
+translate English to Konkani: I work in a bank,हांव बँकेंत काम करतां
+translate English to Konkani: My father is a doctor,म्हजो बापूय दोतोर
+translate English to Konkani: I don't have work today,आज काम ना
+translate English to Konkani: I have a lot of work,म्हाका खूब काम आसा
+translate English to Konkani: I am busy,हांव व्यस्त आसां
+translate English to Konkani: I am free now,आतां हांव मुक्त जालां
+translate English to Konkani: The office is closed,कार्यालय बंद आसा
+translate English to Konkani: I reached office late,ऑफिसांत उसरां पावलो
+translate English to Konkani: I got a new job,नवी नोकरी मेळ्ळी
+translate English to Konkani: I lost my job,नोकरी सोडली
+translate English to Konkani: How much is your salary?,तुमचो पगार कितलो?
+translate English to Konkani: The salary is less,पगार कमी आसा
+translate English to Konkani: I want a promotion,म्हाका प्रमोशन जाय
+translate English to Konkani: I got promoted,म्हाका प्रमोशन मेळ्ळें
+translate English to Konkani: There's a meeting tomorrow,फाल्यां बसका आसा
+translate English to Konkani: I work from nine to five,हांव णव ते पांच काम करतां
+translate English to Konkani: I am on leave today,आयज सुटयेर आसां
+translate English to Konkani: I took a holiday,सुटी घेतली
+translate English to Konkani: My work is finished,म्हजें काम सोंपलें
+translate English to Konkani: The work is pending,काम प्रलंबीत आसा
+translate English to Konkani: I have to work overtime,म्हाका ओव्हरटायम काम करचें पडटा
+translate English to Konkani: I am going on a business trip,हांव वेवसायीक भोंवडेर वता
+translate English to Konkani: I came back from Mumbai,मुंबयच्यान परत आयिल्लो
+translate English to Konkani: I will go to Bangalore,हांव बेंगळुरूक वतलों
+translate English to Konkani: I work hard,हांव कश्ट करतां
+translate English to Konkani: Relax for some time,कांय वेळ आराम घेवचो
+translate English to Konkani: Take a nap,एक झोप घे
+translate English to Konkani: Let's start working,कामाक सुरवात करूंया
+translate English to Konkani: I am not feeling well,म्हाका बरें दिसना
+translate English to Konkani: I have a headache,म्हाका तकली दुखता
+translate English to Konkani: My stomach hurts,पोट दुखता
+translate English to Konkani: I have fever,म्हाका जोर येता
+translate English to Konkani: I have a cold,म्हाका थंडी जाल्या
+translate English to Konkani: I am coughing,खोंकली येता
+translate English to Konkani: Go to the doctor,दोतोरा कडेन वचचें
+translate English to Konkani: Take this medicine,हें वखद घे
+translate English to Konkani: Drink warm water,गरम उदक पि
+translate English to Konkani: Get some rest,थोडो विसव घेवचो
+translate English to Konkani: You look tired,तुमी थकलेले दिसतात
+translate English to Konkani: I am feeling better now,आतां म्हाका बरें दिसता
+translate English to Konkani: The pain is gone,वेदना गेली
+translate English to Konkani: I can't sleep at night,रातच्या वेळार न्हीद येना
+translate English to Konkani: My eyes hurt,दोळे दुखताले
+translate English to Konkani: My back hurts,फाटीक दुखता
+translate English to Konkani: My leg is paining,पांय दुखता
+translate English to Konkani: I fell down,हांव सकल पडलो
+translate English to Konkani: I got injured,म्हाका जखमी जाली
+translate English to Konkani: The wound is healing,घाय बरे जावपाक लागला
+translate English to Konkani: Wash your face,तोंड धु
+translate English to Konkani: Brush your teeth,दांत घांसून घे
+translate English to Konkani: Take a bath,न्हाण घे
+translate English to Konkani: You look healthy,तुमी निरोगी दिसतात
+translate English to Konkani: Exercise daily,दर दिसा व्यायाम करचो
+translate English to Konkani: Where are you going?,खंय वता?
+translate English to Konkani: I am going to the market,हांव बाजारांत वता
+translate English to Konkani: I am going to Goa,हांव गोंयाक वता
+translate English to Konkani: Come with me,म्हजे वांगडा येयात
+translate English to Konkani: I will come with you,हांव तुज्या वांगडा येतलों
+translate English to Konkani: How will you go?,कशें वतले?
+translate English to Konkani: I will go by bus,बशीन वतलों
+translate English to Konkani: I will take a taxi,हांव टॅक्सी घेवन वतलों
+translate English to Konkani: I have a car,म्हागेल गाडी आसा
+translate English to Konkani: Where is the station?,स्टेशन खंय आसा?
+translate English to Konkani: The bus stop is nearby,बस स्टॉप लागीं आसा
+translate English to Konkani: When does the bus come?,बस केन्ना येता?
+translate English to Konkani: The bus is late,बशीक उशीर जाला
+translate English to Konkani: The train left,गाडी भायर सरली
+translate English to Konkani: I missed the train,गाडी चुकली
+translate English to Konkani: How much is the ticket?,तिकेट कितले आसा?
+translate English to Konkani: Give me one ticket,म्हाका एक तिकेट दि
+translate English to Konkani: Which platform?,खंयचो प्लॅटफॉर्म?
+translate English to Konkani: Go straight,सरळ वचचें
+translate English to Konkani: Turn right,उजवे वटेन वचचें
+translate English to Konkani: Turn left,डावी वटेन वचचें
+translate English to Konkani: It's very far,खूब पयस आसा
+translate English to Konkani: It's very close,तो सामको लागीं आसा
+translate English to Konkani: How many kilometers?,कितले किलोमीटर?
+translate English to Konkani: Ten kilometers,धा किलोमीटर
+translate English to Konkani: The road is good,रस्तो बरो आसा
+translate English to Konkani: The road is bad,रस्तो वायट आसा
+translate English to Konkani: There's heavy traffic,थंय व्हड प्रमाणांत येरादारी आसा
+translate English to Konkani: I am going by walk,हांव चलून वता
+translate English to Konkani: Let's go by auto,ऑटोन वचूंया
+translate English to Konkani: Call an Uber,उबराक फोन करचो
+translate English to Konkani: I reached home,घरांत पावलो
+translate English to Konkani: I arrived safely,हांव सुरक्षीत पावलो
+translate English to Konkani: The journey was good,प्रवास बरो आशिल्लो
+translate English to Konkani: I am very tired from traveling,भोंवडेक लागून हांव खूब थकलां
+translate English to Konkani: How much is this?,हें कितलें?
+translate English to Konkani: It's very expensive,खूब खर्चीक आसा
+translate English to Konkani: Make it cheaper,सवाय करचें
+translate English to Konkani: I don't want it,म्हाका तें नाका
+translate English to Konkani: I will take this,हें हांव घेतलों
+translate English to Konkani: Show me that,तें दाखोवचें
+translate English to Konkani: Do you have something else?,तुमचे कडेन आनीक कितें तरी आसा?
+translate English to Konkani: What color do you want?,तुमकां खंयचो रंग जाय?
+translate English to Konkani: I want red,म्हाका तांबडो जाय
+translate English to Konkani: I like this one,म्हाका हें एक आवडटा
+translate English to Konkani: This is good quality,हें बऱ्या दर्जाचें
+translate English to Konkani: This is not good,हें बरें न्हय
+translate English to Konkani: Can you give a discount?,सवलत दिवंक शकता?
+translate English to Konkani: This is my final price,हें म्हजें निमाणें मोल
+translate English to Konkani: Give me a bag,म्हाका एक पोती दि
+translate English to Konkani: Do you have?,तुमचे कडेन आसा?
+translate English to Konkani: I don't have with me,म्हजे वांगडा ना
+translate English to Konkani: Keep the change,बदल दवरात
+translate English to Konkani: I will pay by card,कार्डा वरवीं फारीक करतलों
+translate English to Konkani: I paid in cash,हांवें रोख फारीक केलें
+translate English to Konkani: Where is the ATM?,एटीएम खंय आसा?
+translate English to Konkani: I need to withdraw money,म्हाका पयशे काडपाची गरज आसा
+translate English to Konkani: How much money do you have?,तुमचे कडेन कितले पयशे आसात?
+translate English to Konkani: I don't want money,म्हाका पयशे नाका
+translate English to Konkani: I spent all my money,सगळे पयशे हांवें खर्च केले
+translate English to Konkani: It's very cheap,तो खूब सवाय आसा
+translate English to Konkani: Give me the bill,बिल म्हाका दिव
+translate English to Konkani: I want a receipt,म्हाका पावती जाय
+translate English to Konkani: The shop is closed,दुकान बंद आसा
+translate English to Konkani: When does it open?,केन्ना उगडटा?
+translate English to Konkani: I am very happy,हांव खूब आनंदी आसां
+translate English to Konkani: I am sad,म्हाका दुख्ख जाता
+translate English to Konkani: I am angry,म्हाका राग येता
+translate English to Konkani: Don't be angry,राग कर नाका
+translate English to Konkani: I am scared,म्हाका भंय दिसता
+translate English to Konkani: Don't be afraid,भिनाका
+translate English to Konkani: I love you,हांव तुजेर मोग करता
+translate English to Konkani: I like you very much,म्हाका तु खूब आवडटा
+translate English to Konkani: I don't like him,म्हाका तो आवडना
+translate English to Konkani: I am surprised,म्हाका अजाप जाता
+translate English to Konkani: This is amazing,हें अजापीत करपी
+translate English to Konkani: I am bored,म्हाका कंटाळो आयला
+translate English to Konkani: This is boring,हें कंटाळवाणें
+translate English to Konkani: I am worried,म्हाका हुस्को आसा
+translate English to Konkani: Don't worry,हुस्को करचो न्हय
+translate English to Konkani: Everything will be fine,सगळें बरें जातलें
+translate English to Konkani: I feel good,म्हाका बरें दिसता
+translate English to Konkani: I feel bad,म्हाका वायट दिसता
+translate English to Konkani: I am disappointed,म्हाका निराश जालां
+translate English to Konkani: I am excited,हांव उत्सुक आसां
+translate English to Konkani: This is my house,हें म्हजें घर
+translate English to Konkani: My house is big,म्हजें घर व्हडलें
+translate English to Konkani: Come inside,भितर येयात
+translate English to Konkani: Sit here,हांगा बस
+translate English to Konkani: Close the door,दार बंद करचें
+translate English to Konkani: Open the window,विंडो उगडात
+translate English to Konkani: Turn on the light,लायट सुरू करात
+translate English to Konkani: Turn off the fan,पंखा बंद करात
+translate English to Konkani: It's very dark,खूप काळोख आसा
+translate English to Konkani: Bring that chair,ती कुर्सी हाडून दिवची
+translate English to Konkani: Where is the key?,चावी खंय आसा?
+translate English to Konkani: I lost the key,हांवें चावी गमायली
+translate English to Konkani: Lock the door,दाराक कुलूप लावप
+translate English to Konkani: Clean the room,कुडी निवळ करप
+translate English to Konkani: Sweep the floor,माळो झाडप
+translate English to Konkani: Wash the dishes,आयदनां धुवप
+translate English to Konkani: The room is dirty,कुडी घाण आसा
+translate English to Konkani: The house is clean,घर निवळ आसा
+translate English to Konkani: Who is at home?,घरांत कोण आसा?
+translate English to Konkani: Nobody is home,कोण घरा ना
+translate English to Konkani: Everyone went out,सगळे भायर सरले
+translate English to Konkani: When will they come?,ते केन्ना येतले?
+translate English to Konkani: Switch on the TV,टीव्ही सुरू करात
+translate English to Konkani: The TV is not working,टीव्ही काम करीना
+translate English to Konkani: Call the electrician,इलेक्ट्रीशियनाक फोन करचो
+translate English to Konkani: Call me,म्हाका कॉल कर
+translate English to Konkani: I will call you later,हांव तुका फुडें फोन करतलों
+translate English to Konkani: My phone is not working,म्हजो फोन काम करीना
+translate English to Konkani: The battery is dead,बॅटरी मेल्ली आसा
+translate English to Konkani: Charge the phone,फोन चार्ज करचो
+translate English to Konkani: Send me a message,म्हाका मेसेज धाडात
+translate English to Konkani: I sent you a WhatsApp,तुमकां व्हॉट्सअॅप धाडलो
+translate English to Konkani: Did you get my message?,तुमकां म्हजो संदेश मेळ्ळो काय?
+translate English to Konkani: I didn't receive it,म्हाका मेळ्ळें ना
+translate English to Konkani: The network is bad,नेटवर्क वायट आसा
+translate English to Konkani: There's no signal,सिग्नल ना
+translate English to Konkani: Answer the phone,फोनाक जाप दिवची
+translate English to Konkani: Who is calling?,कोण आपयता?
+translate English to Konkani: Wrong number,चुकीचो आंकडो
+translate English to Konkani: I will call back,हांव परत फोन करतलों
+translate English to Konkani: What happened?,किदें जालें?
+translate English to Konkani: Nothing happened,कांयच जालें ना
+translate English to Konkani: Tell me,म्हाका सांगात
+translate English to Konkani: I don't know,म्हाका खबर ना
+translate English to Konkani: I forgot,विसरलो
+translate English to Konkani: I remember,याद जाता
+translate English to Konkani: Do you remember?,तुमकां याद आसा?
+"translate English to Konkani: Yes, I remember","हय, म्हाका याद आसा"
+"translate English to Konkani: No, I don't remember","ना, म्हाका याद ना"
+translate English to Konkani: What should I do?,हांवें कितें करचें?
+translate English to Konkani: Do whatever you want,जाय तें कर
+translate English to Konkani: Leave it,सोडून दिवचें
+translate English to Konkani: Throw it away,उडून दिवचें
+translate English to Konkani: Keep it here,हांगाच दवरात
+translate English to Konkani: Take this,हें घेवचें
+translate English to Konkani: Give me that,तें म्हाका दि
+translate English to Konkani: Is this yours?,हें तुजें?
+translate English to Konkani: This is mine,हें म्हजें
+translate English to Konkani: That is his,तें ताचें
+translate English to Konkani: Whose is this?,हें कोणाचें?
+translate English to Konkani: I found it,म्हाका तें मेळ्ळें
+translate English to Konkani: I lost it,हांवें तें गमायलें
+translate English to Konkani: Help me find it,म्हाका तें सोदून काडपाक आदार कर
+translate English to Konkani: Where did you keep it?,खंय दवरलो?
+translate English to Konkani: I kept it there,हांवें तें थंयच दवरलें
+translate English to Konkani: It's not here,हांगा ना
+translate English to Konkani: Look properly,सारकें पळोवचें
+translate English to Konkani: I found it,म्हाका तें मेळ्ळें
+translate English to Konkani: Let's go,वचूंया
+translate English to Konkani: Wait for me,म्हजी वाट पळय

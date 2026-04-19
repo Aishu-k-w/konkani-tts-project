@@ -1,0 +1,9 @@
+env/
+__pycache__/
+*.pyc
+cache/
+*.wav
+training_output/
+*.pth
+*.log
+.DS_Store
